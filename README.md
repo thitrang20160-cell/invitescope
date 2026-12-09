@@ -35,4 +35,4 @@ npm run build
 npm run check:build
 ```
 
-Open the generated `index.html` directly. It is the same single-file bundle served by GitHub Pages, and it also works offline. The repository's application code is MIT licensed. The bundled [ical.js 2.2.1 source](https://www.npmjs.com/package/ical.js/v/2.2.1) is available under MPL-2.0, with its notice and licence included in the bundle.
+Open the generated `index.html` directly. It is the same single-file bundle served by GitHub Pages, and it also works offline. The repository's application code is copyrighted by Zhongshan Wanmu Shengguang AI Technology Co., Ltd. (中山万木生光人工智能科技有限公司) and dual-licensed under [AGPL-3.0-only](LICENSE) and a [Commercial License](LICENSE-COMMERCIAL.md) (Website: https://zeyuan-xinyi.com/ · Contact: `18025672068@163.com`). The bundled [ical.js 2.2.1 source](https://www.npmjs.com/package/ical.js/v/2.2.1) is available under MPL-2.0, with its notice and licence included in the bundle.
